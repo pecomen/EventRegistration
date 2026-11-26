@@ -13,11 +13,11 @@ namespace Repository
         }
 
         public DbSet<User> users { get; set; }
-       // public  DbSet<Events> events { get; set; }
+        public  DbSet<Events> events { get; set; }
 
         public DbSet<EventOwner> eventsOwner { get; set; }
 
-        //public DbSet<Invitee> invitee { get; set; }
+        public DbSet<Invitee> invitee { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
